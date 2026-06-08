@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+*.log
+*.swp
+*.preserved.*
+tmp/
+.openclaw/
+sessions/
+tasks/
+logs/

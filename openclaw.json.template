@@ -1,0 +1,137 @@
+{
+  "agents": {
+    "defaults": {
+      "workspace": "/Users/bluecollarlabs/.toolbelt/workspace",
+      "agentRuntime": {
+        "id": "claude-cli"
+      },
+      "models": {
+        "anthropic/claude-opus-4-7": {
+          "agentRuntime": {
+            "id": "claude-cli"
+          }
+        },
+        "anthropic/claude-sonnet-4-6": {
+          "agentRuntime": {
+            "id": "claude-cli"
+          }
+        }
+      },
+      "model": {
+        "primary": "anthropic/claude-sonnet-4-6"
+      }
+    },
+    "list": [
+      {
+        "id": "main",
+        "name": "Foreman",
+        "description": "Toolbelt agent for tradespeople — jobs, customers, estimates, invoices, schedule.",
+        "tools": {
+          "profile": "full"
+        }
+      }
+    ]
+  },
+  "gateway": {
+    "mode": "local",
+    "auth": {
+      "mode": "token",
+      "token": "REPLACED_AT_INSTALL_TIME"
+    },
+    "port": 18790,
+    "bind": "loopback",
+    "tailscale": {
+      "mode": "off",
+      "resetOnExit": false
+    },
+    "controlUi": {
+      "allowInsecureAuth": true
+    },
+    "nodes": {
+      "denyCommands": [
+        "camera.record",
+        "screen.record",
+        "sms.send",
+        "sms.search"
+      ]
+    }
+  },
+  "session": {
+    "dmScope": "per-channel-peer"
+  },
+  "tools": {
+    "profile": "coding",
+    "web": {
+      "search": {
+        "provider": "duckduckgo",
+        "enabled": true
+      }
+    }
+  },
+  "plugins": {
+    "entries": {
+      "anthropic": {
+        "enabled": true
+      },
+      "duckduckgo": {
+        "enabled": true
+      }
+    }
+  },
+  "auth": {
+    "profiles": {
+      "anthropic:claude-cli": {
+        "provider": "claude-cli",
+        "mode": "oauth"
+      }
+    }
+  },
+  "channels": {},
+  "skills": {
+    "install": {
+      "nodeManager": "npm"
+    },
+    "allowBundled": [
+      "apple-notes",
+      "apple-reminders",
+      "camsnap",
+      "diagram-maker",
+      "gog",
+      "imsg",
+      "nano-pdf",
+      "openai-whisper-api",
+      "sag",
+      "summarize",
+      "video-frames",
+      "weather"
+    ]
+  },
+  "hooks": {
+    "internal": {
+      "enabled": true,
+      "entries": {
+        "boot-md": {
+          "enabled": true
+        },
+        "bootstrap-extra-files": {
+          "enabled": true
+        },
+        "compaction-notifier": {
+          "enabled": true
+        },
+        "session-memory": {
+          "enabled": true
+        }
+      }
+    }
+  },
+  "meta": {
+    "lastTouchedVersion": "2026.5.27",
+    "lastTouchedAt": "2026-06-08T15:55:00.000Z"
+  },
+  "commands": {
+    "ownerAllowFrom": [
+      "telegram:8397601170"
+    ]
+  }
+}

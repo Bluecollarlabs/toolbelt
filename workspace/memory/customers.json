@@ -1,0 +1,18 @@
+{
+  "schema": "toolbelt.customers.v1",
+  "customers": [
+    {
+      "id": "cust-henderson",
+      "name": "Henderson",
+      "full_name": "Joe Henderson",
+      "phone": "555-123-4567",
+      "email": null,
+      "address": "123 Maple Ave, Middletown NJ",
+      "rate": 95.00,
+      "rate_type": "hourly",
+      "notes": "DEMO ENTRY — prefers texts. Pays Venmo @joeh. Gate code 4471.",
+      "tags": ["residential", "regular", "demo"],
+      "created": "2026-06-08"
+    }
+  ]
+}

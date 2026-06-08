@@ -1,0 +1,18 @@
+{
+  "schema": "toolbelt.jobs.v1",
+  "jobs": [
+    {
+      "id": "job-1717862400",
+      "customer": "Henderson",
+      "date": "2026-06-08",
+      "hours": 4.0,
+      "materials": [
+        {"item": "copper pipe 3/4in", "cost": 180.00, "notes": "20ft + fittings"}
+      ],
+      "notes": "DEMO — bathroom rough-in, replaced supply lines under sink",
+      "status": "done",
+      "invoiced": false,
+      "invoice_id": null
+    }
+  ]
+}
